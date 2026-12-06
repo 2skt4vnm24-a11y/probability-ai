@@ -1,0 +1,9 @@
+{
+  "name": "ROULETTE AI ANALYZER",
+  "short_name": "Roulette AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "lang": "pt-PT"
+}

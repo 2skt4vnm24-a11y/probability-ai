@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090d16">
+  <title>ROULETTE AI ANALYZER</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">SIMULADOR EDUCATIVO</div>
+      <h1>ROULETTE <span>AI</span></h1>
+      <p class="sub">ANALYZER · Roleta europeia · 0–36</p>
+    </header>
+
+    <section class="notice">
+      <strong>Modo de aprendizagem</strong>
+      <p>Resultados aleatórios para explorar frequências e probabilidades. Não prevê jogadas reais nem recomenda apostas.</p>
+    </section>
+
+    <section class="stats">
+      <article><small>SIMULAÇÕES</small><b id="total">0</b></article>
+      <article><small>VERMELHO</small><b id="red">0</b></article>
+      <article><small>PRETO</small><b id="black">0</b></article>
+      <article><small>ZERO</small><b id="zero">0</b></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><h2>Simulador</h2><span class="live-dot">● PRONTO</span></div>
+      <div class="last-result" id="lastResult">—</div>
+      <p class="muted" id="lastLabel">Ainda não existem resultados.</p>
+      <div class="actions">
+        <button id="spin" class="primary">SIMULAR 1 JOGADA</button>
+        <button id="batch" class="secondary">SIMULAR 100</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><h2>Distribuição observada</h2><span class="muted">desde o início</span></div>
+      <div class="bar-row"><span>Vermelho</span><div class="track"><i id="redBar" class="red-bar"></i></div><b id="redPct">0%</b></div>
+      <div class="bar-row"><span>Preto</span><div class="track"><i id="blackBar" class="black-bar"></i></div><b id="blackPct">0%</b></div>
+      <div class="bar-row"><span>Zero</span><div class="track"><i id="zeroBar" class="zero-bar"></i></div><b id="zeroPct">0%</b></div>
+      <p class="footnote">A frequência numa amostra pode diferir da probabilidade teórica. Cada jogada simulada é independente.</p>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><h2>Últimos resultados</h2><button id="clear" class="text-btn">Limpar histórico</button></div>
+      <div id="history" class="history"><span class="muted">O histórico aparecerá aqui.</span></div>
+    </section>
+
+    <footer>ROULETTE AI ANALYZER · SIMULAÇÃO LOCAL NO TEU DISPOSITIVO</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
